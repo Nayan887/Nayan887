@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I’m Nayan Jyoti Das 👋
 
-<!--
-**Nayan887/Nayan887** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Department, Faculty Higher Secondary School, North Guwahati, Assam**
 
-Here are some ideas to get you started:
+I build practical web tools that make everyday school work simpler for staff, students and parents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured work
+
+### FHSS Guardian Portal
+A web portal that connects parents with the school.
+
+- 📋 Attendance records and monthly percentage
+- 📚 Monthly teaching logs and study materials
+- 📝 Examination marksheet access, controlled by the school
+- ✉️ School messages to guardians
+- 🔐 Separate logins for guardians and staff
+
+🔗 [facultyschool.org](https://www.facultyschool.org)
+
+## 💻 Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [MCQ Exam System](https://github.com/Nayan887/Mcq_ExamSystem) | Create, manage and evaluate multiple-choice exams, with automated scoring and performance tracking | JavaScript |
+| [Job Employment Platform](https://github.com/Nayan887/job_employ_platform) | A web platform for jobs and employment | PHP |
+| [Exam Frontend](https://github.com/Nayan887/exam-frontend) | The front end for an online examination system | Web |
+
+## 🛠️ Tech stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+## 🌱 Currently
+
+- Improving the FHSS Guardian Portal
+- Improving the FHSS website
+- Learning more about secure web development
+
+## 📫 Get in touch
+
+[![GitHub](https://img.shields.io/badge/GitHub-Nayan887-181717?style=for-the-badge&logo=github)](https://github.com/Nayan887)
